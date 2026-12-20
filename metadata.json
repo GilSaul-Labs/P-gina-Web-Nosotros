@@ -1,0 +1,6 @@
+{
+  "name": "Empresa de Desarrollo",
+  "description": "Estudio mexicano de desarrollo de software a la medida: páginas web profesionales, aplicaciones móviles multiplataforma, sistemas empresariales y automatización con IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

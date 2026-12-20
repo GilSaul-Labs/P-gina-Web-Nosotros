@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es-MX" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Básico -->
+    <title>Empresa de Desarrollo – Software a la Medida en México</title>
+    <meta
+      name="description"
+      content="Estudio de desarrollo de software en México. Creamos páginas web, apps móviles, sistemas a la medida y soluciones con IA para hacer crecer tu negocio."
+    />
+    <meta name="author" content="Empresa de Desarrollo" />
+    <meta name="theme-color" content="#0A0F1C" />
+
+    <!-- Open Graph / Redes Sociales -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:site_name" content="Empresa de Desarrollo" />
+    <meta property="og:title" content="Empresa de Desarrollo – Software a la Medida en México" />
+    <meta
+      property="og:description"
+      content="Convertimos tu idea en tecnología que funciona: páginas web, apps móviles, sistemas personalizados y automatización con IA."
+    />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Empresa de Desarrollo – Software a la Medida en México" />
+    <meta
+      name="twitter:description"
+      content="Estudio mexicano de desarrollo de software. Páginas web, aplicaciones móviles y sistemas a la medida."
+    />
+
+    <!-- Favicon SVG embebido -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2322D3EE'/%3E%3Cstop offset='100%25' stop-color='%238B5CF6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230A0F1C'/%3E%3Cpath d='M18 22L28 32L18 42M32 42H46' stroke='url(%23g)' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E"
+    />
+
+    <!-- Google Fonts: Outfit (display), DM Sans (texto) y JetBrains Mono (cifras tabulares) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Datos estructurados Schema.org (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Empresa de Desarrollo",
+        "description": "Estudio mexicano de desarrollo de software a la medida: páginas web profesionales, aplicaciones móviles multiplataforma, sistemas administrativos e integración de IA.",
+        "areaServed": {
+          "@type": "Country",
+          "name": "México"
+        },
+        "priceRange": "$$",
+        "sameAs": ["https://github.com/GilSaul-Labs"]
+      }
+    </script>
+
+    <!-- Inicialización de tema sin parpadeo (oscuro por defecto) -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('ed-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#0A0F1C] dark:text-slate-100 antialiased selection:bg-cyan-400/25 selection:text-cyan-900 dark:selection:text-cyan-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
